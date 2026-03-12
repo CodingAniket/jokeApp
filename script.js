@@ -6,7 +6,6 @@ const randomJokeGenerator=async()=>{
     try{
 let response=await fetch("https://v2.jokeapi.dev/joke/Any?safe-mode");
 let data=await response.json();
-console.log(data);
 document.getElementById("category").innerText=data.category;
 if(data.type==="twopart")
 document.getElementById("joke-text").innerHTML=`<p>${data.setup}<br>${data.delivery}</p>`;
